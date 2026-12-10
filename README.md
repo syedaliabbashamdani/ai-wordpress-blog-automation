@@ -235,5 +235,9 @@ I can build customized AI-powered content automation systems that connect your A
 **Developer:** Syed Ali Abbas  
 **GitHub:** https://github.com/syedaliabbashamdani
 
-**Portfolio:** Add your Notion portfolio link here  
-**Fiverr:** Add your Fiverr profile link here
+**NOTION:** https://respected-paw-748.notion.site/Syed-Ali-Abbas-AI-Automation-Portfolio-412478c5700780749616f76836cb155c?pvs=149
+
+**Contact:** itsmesyedali3@gmail.com
+
+---
+**Fiverr:** Available soon..
